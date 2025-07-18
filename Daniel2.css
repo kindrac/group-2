@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.row{
+    margin: 0 !important ;
+}
+.col-md-8,.col-md-4{
+    padding: initial !important;
+}
+.image-box{
+    text-align: center;
+    height: 150%;
+    width: 100%;
+    background-image: url(1721693978315.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.image-box h1{
+    color: #fff;
+    font-size: 50px;
+    padding-top: 130px;
+}
+.partner-logo{
+    bottom: 20px;
+    position: absolute;
+    padding-right: 400px;
+}
+.partner-logo img{
+    width: 9%;
+    margin: 0 7%;
+}
+.form-container{
+    height: 100%;
+}
+.menu{
+    padding: 15px 20px 0;
+    border-bottom: 2px solid #c200ff ;
+}
+.menu button{
+    background: transparent;
+    border: none;
+    outline: none !important;
+    margin: 0 12px;
+    padding: 0 10px 5px 10px;
+}
+.from-box{
+    margin-top: 70px;
+    text-align: center;
+}
+.from-box h1{
+    margin-bottom: 50px;
+    color: #c200ff;
+}
+.from-box input{
+    margin-bottom: 40px;
+    width: 300px;
+    border: none;
+    outline: none;
+    padding: 5px 0;
+    background: transparent;
+    border-bottom: 1px solid #c200ff;
+}
+.from-box button{
+    width: 150px;
+    padding: 5px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    background: #c200ff;
+    color: #fff;
+    font-weight: 600px; 
+}
+#register-tap{
+    display: none;
+}
+#loginbtn{
+    border-bottom: 4px solid #c200ff;
+}

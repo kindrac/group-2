@@ -1,0 +1,15 @@
+
+.red{
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.c1{
+    background-color: brown;
+    color: white;
+    max-width: 40px;
+}
+body{
+    background-color: red;
+}

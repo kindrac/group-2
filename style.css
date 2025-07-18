@@ -1,0 +1,17 @@
+body{
+    background-color: blue;
+}
+.p1{
+    color: brown;
+    background-color: black;
+    max-width:40px;
+}
+.xxx{
+    color: pink;
+    text-align: center;
+}
+.p2{
+    color: hotpink;
+    background-color: black;
+    max-width: 30px;
+}

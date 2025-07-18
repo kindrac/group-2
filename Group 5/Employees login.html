@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+</head>
+<style>
+    body{
+       background-color: rgb(81, 81, 186);
+    }
+    .section1{
+        padding-left: 50px;
+        background-color: aliceblue;
+        border: 5px solid black;
+        width: 470px;
+        height: 600px;
+        border-radius: 10px;
+        margin-left: 380px;
+    }
+    h2{
+        padding-left: 70px;
+    }
+    .a{
+        padding-left: 140px;
+    }
+    .x{
+      padding-left: 170px;
+      padding-top: 50px;
+    }
+</style>
+<body>
+    <section class="section1" id="register">
+        <b><h2>CREATE AN ACCUONT</h2></b>
+        <p class="a">REGISTER HERE</p>
+        <form method="POST" action="register.php">
+            <section>
+              <b><p>First Name:</p></b>        
+              <input type="text" name="name" placeholder="First Name" required /><br>
+              <b><p>Last Name:</p></b>
+              <input type="text" name="name" placeholder="Last Name" required /><br>
+              <b><p>Email:</p></b>
+              <input type="email" name="email" placeholder="Email" required /><br>
+              <b><p>Password(*** *** ***):</p></b>
+              <input type="password" name="password" placeholder="Password" required /><br>
+            </section><br>
+          <select name="role" required>
+            <option value="">SELECT ROLE</option>
+            <option value="jobseeker">INTERN/TRAINEES</option>
+            <option value="jobseeker">MANAGER</option>
+            <option value="jobseeker">CONTRACTORS</option>
+            <option value="jobseeker">VOLUNTEERS</option>
+          </select><br>
+          <section class="x"><button type="submit">Register</button></section>
+        </form>
+      </section>
+</body>
+</html>
